@@ -1,0 +1,5 @@
+num1=float(input("Please input the first number"))
+num2=float(input("Please input the second number"))
+num3=float(input("Please input the third number"))
+sum = round(float(num1+num2+num3),2)
+print(sum)
